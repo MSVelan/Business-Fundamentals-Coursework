@@ -1,123 +1,122 @@
 # Business Fundamentals Coursework
 
-A collection of individual analyses, case studies, and team projects applying corporate strategy, financial accounting, marketing, operations, product management, and vendor governance frameworks to real-world and simulated business problems.
+Applied coursework covering corporate strategy, financial accounting, retail merchandising, strategic sourcing, product management, and vendor governance.
 
 ## About This Repository
 
-This repository houses deliverables from a **Business Fundamentals** course. Rather than treating business functions in isolation, the coursework combines quantitative financial modeling, observational field research, product discovery, and contract risk analysis to practice making and defending executive-level decisions.
+This repository contains individual assignments, case studies, and group projects from a **Business Fundamentals** course. Each deliverable pairs management frameworks with financial modeling, contract analysis, or field observation to evaluate business decisions.
 
-> **Note on verification:** Individual task splits for the group projects (Team 6, Group Case Exercise 14, and Group 06), course code, semester dates, and instructor details are not specified in the source files. Where individual contributions are unstated, equal team contribution is assumed.
-
-## Table of Contents
+## Contents
 
 - [Project Summary](#project-summary)
-- [Course Overview](#course-overview)
+- [Core Concepts Covered](#core-concepts-covered)
 - [Projects](#projects)
-  - [1. Varun Beverages Limited: Market & Financial Analysis](#1-varun-beverages-limited-market--financial-analysis)
-  - [2. Vantage Foods: Financial Statements, Ratio Analysis & Valuation](#2-vantage-foods-financial-statements-ratio-analysis--valuation)
-  - [3. Retail Merchandising & Shelf Placement Strategy](#3-retail-merchandising--shelf-placement-strategy)
-  - [4. BYJU'S: Twenty-Two Billion to Zero — Strategy Post-Mortem](#4-byjus-twenty-two-billion-to-zero--strategy-post-mortem)
-  - [5. IIITH Opportunity Hub: Product Strategy & Validation](#5-iiith-opportunity-hub-product-strategy--validation)
-  - [6. Helix Therapeutics: Phase III CRO Outsourcing & Governance](#6-helix-therapeutics-phase-iii-cro-outsourcing--governance)
 - [Concept Map](#concept-map)
-- [Skills and Tools](#skills-and-tools)
+- [Skills & Tools](#skills--tools)
 - [Key Takeaways](#key-takeaways)
 - [Repository Structure](#repository-structure)
 
 ## Project Summary
 
-| Project | Type | Key Frameworks | One-Line Takeaway |
-| :--- | :--- | :--- | :--- |
-| **Varun Beverages Limited (VBL)** | Individual assignment | B2B2C Franchise Model, Margin & Competitive Analysis | Financial and strategic analysis of VBL's Q2 CY2026 performance, showing how international expansion, franchise scale, and product mix drive growth despite acquisition-led margin pressure. |
-| **Vantage Foods** | Individual assignment | Financial Statements, Ratio Analysis, 12x P/E Valuation | Full-cycle financial accounting, ratio analysis, and 12x P/E valuation for Vantage Foods' April 2026 operations, paired with debt-financing and May 2026 budgeting recommendations. |
-| **Retail Merchandising Audit** | Individual assignment | Observational Merchandising & Shelf-Tier Audit | Observational retail study showing how eye-level, top-shelf, and front-of-row placement direct shopper attention toward high-margin and health-positioned products. |
-| **BYJU'S Strategy Post-Mortem** | Case study | Unit Economics, M&A Value Testing, Governance Analysis | Post-mortem of BYJU'S $22B-to-zero collapse, tracing insolvency to unintegrated M&A, misaligned incentives, and a June 2023 governance breakdown. |
-| **IIITH Opportunity Hub** | Group project (Team 6) | Kano Model, Conjoint Analysis, Norman Audit, QFD, Lean Validation | Product management and UX strategy for Team 6's IIITH Opportunity Hub, combining Kano, Conjoint, Norman, QFD, and a 14-day lean validation plan. |
-| **Helix Therapeutics CRO Sourcing** | Group project (Group 06) | TCE, Kraljic Matrix, 5-Year TCO, Contract Redlining, 3-Tier Governance | Strategic CRO sourcing and contract governance for Helix Therapeutics, using 5-year TCO ($224.25M vs. $253.27M) and risk redlining to avoid the winner's curse. |
+| Project | Type | Core Frameworks | Files | Takeaway |
+| :--- | :--- | :--- | :--- | :--- |
+| **Varun Beverages (VBL)** | Individual | B2B2C Franchise Model, Margin & Competitive Analysis | [Assignment1.pdf](./Assignment1.pdf) | International volume growth and product mix offset acquisition-led margin pressure in Q2 CY2026. |
+| **Vantage Foods** | Individual | Financial Statements, Ratios, 12x P/E Valuation | [Assignment2.pdf](./Assignment2.pdf) | Strong liquidity and low leverage support moderate borrowing if operating costs stay controlled. |
+| **Retail Merchandising** | Individual | In-Store Shelf-Tier & Placement Audit | [Assignment4.pdf](./Assignment4.pdf) | Supermarkets use eye-level and front-of-row placement to steer shoppers toward high-margin and healthier items. |
+| **BYJU'S Post-Mortem** | Case study | Unit Economics, M&A Evaluation, Governance Analysis | [ByjusCaseStudyQn.pdf](./Byjus_CaseStudy/ByjusCaseStudyQn.pdf), [BYJUS_Strategy_breakdown.docx](./Byjus_CaseStudy/BYJUS_Strategy_breakdown.docx) | Unintegrated acquisitions, high debt, and a June 2023 governance breakdown turned illiquidity into insolvency. |
+| **IIITH Opportunity Hub** | Group (Team 6) | Kano, Conjoint, Norman Audit, QFD, Lean Validation | [CCPD_singlePage.pptx](./CCP/CCPD_singlePage.pptx), [CCPElaborate.pdf](./CCP/CCPElaborate.pdf), [CCPPresentation_6.pdf](./CCP/CCPPresentation_6.pdf) | Centralizing campus roles with status tracking solves discovery friction, pending coordinator adoption. |
+| **Helix Therapeutics** | Group (Group 06) | TCE, Kraljic Matrix, 5-Year TCO, Contract Redlining | [Helix_qn.docx](./Vendor-Management-and-Contracts/Helix_qn.docx), [Helix_soln.docx](./Vendor-Management-and-Contracts/Helix_soln.docx) | Multi-year TCO ($224.25M vs. $253.27M) and quality gates prevent the winner's curse in CRO selection. |
 
-## Course Overview
+## Core Concepts Covered
 
-The coursework spans seven core management pillars:
-
-- **Corporate & Competitive Strategy:** Evaluating franchise business models, global expansion, M&A integration, and capital-disciplined competition.
-- **Financial Accounting, Ratio Analysis & Valuation:** Building core financial statements, verifying the accounting equation, calculating liquidity/profitability ratios, and estimating equity value.
-- **Marketing & Retail Merchandising:** Understanding how physical shelf placement, pricing tiers, and customer acquisition dynamics shape demand and unit economics.
-- **Operations, Supply Chain & Strategic Sourcing:** Making make-vs-buy decisions, segmenting suppliers, and modeling multi-year Total Cost of Ownership (TCO).
-- **Corporate Governance, Risk & Contract Management:** Treating governance as a strategic asset, redlining vendor contracts, and enforcing regulatory compliance.
-- **Product Management, UX Design & Lean Validation:** Prioritizing user needs, auditing usability, setting engineering benchmarks, and testing risky assumptions with rapid experiments.
-- **Sales Incentives & Organizational Alignment:** Diagnosing how commission structures and sales-driven credit models affect cash flow and long-term business health.
+- **Corporate & Competitive Strategy:** Franchise scaling, global expansion, M&A integration, and capital-disciplined competition.
+- **Financial Accounting & Valuation:** Statement compilation, accounting equation checks, ratio analysis, and P/E valuation.
+- **Marketing & Merchandising:** Physical shelf-tier economics, health positioning, and customer acquisition dynamics.
+- **Operations & Strategic Sourcing:** Make-vs-buy decisions, supplier segmentation, and multi-year Total Cost of Ownership (TCO).
+- **Governance, Risk & Contracts:** Board oversight as a strategic asset, contract redlining, and regulatory compliance.
+- **Product Management & UX:** Feature prioritization, usability audits, engineering benchmarks, and lean experimentation.
+- **Sales Incentives & Alignment:** How bookings-driven commissions and credit models affect cash collection.
 
 ## Projects
 
-### 1. Varun Beverages Limited: Market & Financial Analysis
+### 1. Varun Beverages Limited: Market & Financial Analysis ([Assignment1.pdf](./Assignment1.pdf))
 
-- **Problem:** How does Varun Beverages Limited (VBL) sustain growth under its PepsiCo franchise model, what drove its Q2 CY2026 results, and why were rivals absent from the same earnings headline?
-- **Approach:** Analyzed VBL's B2B2C bottling model, quarterly revenue and margin performance, international expansion, and competitive landscape against peers like Coca-Cola India and Reliance Consumer Products.
-- **Key Findings:** Consolidated PAT rose 15.5% YoY to ₹1,521 crore and revenue grew 20.4% YoY to ₹8,451 crore on 19.8% volume growth (466.7 million cases), led by a 38.4% surge in international volumes and high-growth products like Sting. EBITDA margin dipped to 27.7% and finance costs jumped 55.8% YoY due to the Twizza acquisition in South Africa. Competitors were absent from the headline because they are multinational subsidiaries, privately held, or part of larger conglomerates without comparable quarterly acquisitions.
-- **Takeaway:** Disciplined manufacturing, distribution scale, and international diversification sustain VBL's competitive edge even through acquisition-led margin pressure.
+- **Focus:** Evaluate how VBL sustains growth under its PepsiCo bottling franchise, what drove Q2 CY2026 results, and why rivals were absent from the earnings headline.
+- **Key Points:**
+  - Revenue grew 20.4% YoY to ₹8,451 crore on 19.8% volume growth (466.7M cases), led by a 38.4% surge in international volumes and energy drink brands like Sting.
+  - Consolidated net profit (PAT) rose to ₹1,521 crore (+15.5% YoY) in the narrative report *(note: the summary table in [Assignment1.pdf](./Assignment1.pdf) lists ₹1,525 crore / +15.1% YoY)*.
+  - Consolidating South African acquisition Twizza narrowed EBITDA margin to 27.7% and increased finance costs by 55.8% YoY.
+  - Rivals (including Coca-Cola India and Reliance Consumer Products) did not appear in the same headline due to private or conglomerate reporting structures and the absence of comparable quarterly acquisitions.
 
-### 2. Vantage Foods: Financial Statements, Ratio Analysis & Valuation
+### 2. Vantage Foods: Financial Statements, Ratios & Valuation ([Assignment2.pdf](./Assignment2.pdf))
 
-- **Problem:** How did Vantage Foods perform in its first month of operations (April 2026), what is its implied valuation, how should it finance expansion, and what should it target for May 2026?
-- **Approach:** Compiled the Income Statement, Balance Sheet, and Cash Flow Statement; verified the accounting equation; calculated liquidity, leverage, and profitability ratios; and applied a 12x P/E multiple.
-- **Key Findings:** Generated ₹8,00,000 in revenue, ₹1,67,000 in net profit (20.88% margin), and ₹52,000 in Free Cash Flow after ₹3,00,000 in equipment capex, with Total Assets balancing Liabilities + Equity at ₹18,67,000. Strong liquidity (Current Ratio 5.24, Quick Ratio 5.17) and low leverage (Debt-to-Equity 0.34) support moderate **debt financing** over equity dilution, with an implied equity value of ₹20,04,000 and a May 2026 target of ₹8.5 lakh in sales at a >=22% EBITDA margin.
-- **Takeaway:** Healthy profitability and conservative leverage position Vantage Foods for debt-funded growth, provided operating expenses are controlled to convert sales into free cash flow.
+- **Focus:** Assess April 2026 financial performance, estimate equity value, recommend a financing path, and set a May 2026 budget target.
+- **Key Points:**
+  - Compiled Income Statement, Balance Sheet, and Cash Flow Statement, balancing Assets = Liabilities + Equity at ₹18,67,000.
+  - Recorded ₹8,00,000 revenue, ₹1,67,000 net profit (20.88% margin), and ₹52,000 Free Cash Flow after ₹3,00,000 in equipment capex.
+  - Strong liquidity (Current Ratio 5.24, Quick Ratio 5.17) and low leverage (Debt-to-Equity 0.34) favor borrowing over equity dilution, with an implied 12x P/E equity value of ₹20,04,000.
+  - Recommended targeting ₹8.5 lakh in May 2026 sales while maintaining at least a 22% EBITDA margin and limiting operating cost growth.
 
-### 3. Retail Merchandising & Shelf Placement Strategy
+### 3. Retail Merchandising & Shelf Placement ([Assignment4.pdf](./Assignment4.pdf))
 
-- **Problem:** How do supermarkets structure vertical shelf tiers and product positioning to capture shopper attention and maximize category profitability?
-- **Approach:** Conducted an observational in-store audit with supporting photography across biscuits, snacks/dry fruits, and spreads/soups.
-- **Key Findings:** High-velocity, high-margin, and heavily marketed brands occupy eye-level middle shelves, while top shelves hold larger family packs or premium healthier alternatives, and bottom shelves house smaller pack sizes and budget options. Healthier products are placed on middle/top shelves and positioned first in the row ahead of standard equivalents to command higher margins. *(Findings are qualitative; no quantitative sales or foot-traffic figures were recorded.)*
-- **Takeaway:** Physical shelf architecture is a deliberate margin-optimization lever that guides shopper attention toward high-velocity and premium health-positioned goods.
+- **Focus:** Observe how supermarkets allocate vertical shelf space and position healthier alternatives across biscuits, snacks/dry fruits, and spreads/soups.
+- **Key Points:**
+  - Eye-level middle shelves feature fast-moving, high-margin, and heavily marketed brands.
+  - Top shelves hold bulk/family packs and higher-priced healthier options; bottom shelves carry smaller packs and budget items.
+  - Healthier alternatives are placed on middle or top shelves and positioned at the front of the row ahead of standard versions to capture higher margins. *(Qualitative audit supported by store photos in [Assignment4.pdf](./Assignment4.pdf); no sales figures recorded.)*
 
-### 4. BYJU'S: Twenty-Two Billion to Zero — Strategy Post-Mortem
+### 4. BYJU'S: Twenty-Two Billion to Zero ([ByjusCaseStudyQn.pdf](./Byjus_CaseStudy/ByjusCaseStudyQn.pdf), [BYJUS_Strategy_breakdown.docx](./Byjus_CaseStudy/BYJUS_Strategy_breakdown.docx))
 
-- **Problem:** What caused Think & Learn Pvt Ltd (BYJU'S) to collapse from a $22 billion valuation to court-supervised insolvency, where was the point of no return, and what restructuring path could have saved it?
-- **Approach:** Built a strategic post-mortem across unit economics, M&A integration ($2B+ across nine acquisitions including Aakash, WhiteHat Jr, Great Learning, and Epic), governance timelines, and competitor benchmarking against PhysicsWallah.
-- **Key Findings:** Pinpoints June 2023, when statutory auditor Deloitte and three independent directors resigned, as the point of no return that destroyed lender trust and turned illiquidity into insolvency. This contrasts sharply with PhysicsWallah's capital-disciplined path (net loss narrowing from ₹1,131 crore in FY24 to ₹243 crore in FY25, ₹72 crore quarterly profit in Sept 2025, and an IPO in Nov 2025). Recommends **Alternative C (Ring-fence and Sell Down)**: stabilize governance and open Term Loan B standstill talks in weeks 0–8, then ring-fence Aakash Educational Services and divest non-core digital assets in months 2–6.
-- **Takeaway:** Unintegrated scale is not a moat, and corporate governance is the final safeguard against leverage and incentive failures.
+- **Focus:** Diagnose why Think & Learn Pvt Ltd collapsed from a $22B valuation to insolvency and identify a viable turnaround path based on the case brief ([ByjusCaseStudyQn.pdf](./Byjus_CaseStudy/ByjusCaseStudyQn.pdf)) and strategic analysis ([BYJUS_Strategy_breakdown.docx](./Byjus_CaseStudy/BYJUS_Strategy_breakdown.docx)).
+- **Key Points:**
+  - Raised $1.2B in offshore debt (Nov 2021) and spent $2B+ across nine mostly digital acquisitions (including Aakash, WhiteHat Jr, Great Learning, and Epic) alongside heavy sports sponsorships just as pandemic demand cooled.
+  - Pinpoints June 2023, when auditor Deloitte and three independent directors resigned in the same week, as the point of no return that closed off private refinancing.
+  - Contrasts BYJU'S with capital-disciplined competitor PhysicsWallah, which narrowed net losses from ₹1,131 crore (FY24) to ₹243 crore (FY25), posted ₹72.33 crore in quarterly net profit (Sept 2025 quarter), and listed in Nov 2025.
+  - Concludes in [BYJUS_Strategy_breakdown.docx](./Byjus_CaseStudy/BYJUS_Strategy_breakdown.docx) that BYJU'S needed to isolate profitable subsidiary Aakash Educational Services and sell non-core digital assets to pay down senior debt before court-supervised insolvency took hold.
 
-### 5. IIITH Opportunity Hub: Product Strategy & Validation
+### 5. IIITH Opportunity Hub ([CCPD_singlePage.pptx](./CCP/CCPD_singlePage.pptx), [CCPElaborate.pdf](./CCP/CCPElaborate.pdf), [CCPPresentation_6.pdf](./CCP/CCPPresentation_6.pdf))
 
-- **Problem:** Campus opportunities at IIITH (RA roles, internships, projects, volunteering) are scattered across email, WhatsApp, and Moodle, leading to missed announcements, mismatched applicants, and applicant silence.
-- **Approach:** Applied user-centered discovery, Kano feature categorization, Conjoint attribute analysis, a Norman door UX audit, Quality Function Deployment (QFD) with engineering targets, low-fidelity prototyping, and a 14-day Build-Measure-Learn plan.
-- **Key Findings:** Users prioritize transparent application status and easy discovery of relevant roles over reduced application effort. Proposed a centralized platform behind institute login with structured templates, skill-based recommendations, and one-tap interest, identifying early faculty and coordinator adoption as the riskiest assumption to validate first. *(The 14-day validation test is a proposed experiment; post-execution adoption metrics are not in the sources.)*
-- **Takeaway:** Solving campus opportunity chaos requires status transparency and fast, precise discovery, validated with coordinators before full engineering build-out.
+- **Focus:** Solve fragmented campus opportunity discovery (RA roles, internships, projects, volunteering) across email, WhatsApp, and Moodle, documented across a one-page summary ([CCPD_singlePage.pptx](./CCP/CCPD_singlePage.pptx)), full product brief ([CCPElaborate.pdf](./CCP/CCPElaborate.pdf)), and team deck ([CCPPresentation_6.pdf](./CCP/CCPPresentation_6.pdf)).
+- **Key Points:**
+  - User research showed that application status visibility and relevant role discovery outweigh application effort in driving user preference.
+  - Proposed a campus-authenticated web hub with structured templates, skill-based matching, and status tracking, backed by QFD targets for search latency and alert speed.
+  - Designed a 3-day Build and 14-day Measure-Learn test in [CCPElaborate.pdf](./CCP/CCPElaborate.pdf) using a landing page, form, and shared sheet with explicit Persevere/Iterate/Pivot thresholds (60%+ poster conversion, 40%+ week-2 student return, 70%+ status updates within 72 hours). *(Proposed validation plan; post-launch metrics are not in the sources.)*
 
-### 6. Helix Therapeutics: Phase III CRO Outsourcing & Governance
+### 6. Helix Therapeutics: Phase III CRO Outsourcing ([Helix_qn.docx](./Vendor-Management-and-Contracts/Helix_qn.docx), [Helix_soln.docx](./Vendor-Management-and-Contracts/Helix_soln.docx))
 
-- **Problem:** How should Helix Therapeutics select a Contract Research Organization (CRO) for its Phase III clinical trial, mitigate contract and regulatory risks, and govern the vendor relationship?
-- **Team (Group 06):** Aditya Pandya, Muthiah Sivavelan, Varshitha, Aniket Anand, Shrut Viroja Patel.
-- **Approach:** Applied Transaction-Cost Economics (TCE), the Kraljic Matrix, pre-bid fixed weighted scoring with a quality gate, 5-year Total Cost of Ownership (TCO) and 8% discounted sensitivity modeling, contract redlining, SLA pricing, and three-tier governance.
-- **Key Findings:** Recommends **MedPhase Partners** over lowest-bidder **BharatClin** and TrialCorp Global. Although BharatClin quoted 21% less in Year 1 ($30.00M vs. $38.00M), MedPhase delivers a $29.02M (11.5%) 5-year TCO advantage ($224.25M vs. $253.27M; $178.71M vs. $198.75M discounted at 8%) due to BharatClin's 15% annual escalation and $30.00M in projected quality-failure costs. BharatClin also fails the minimum quality gate of 7 (scoring 6). The vendor's standard contract is rejected: it included a $250,000 liability cap, barred regulator access, unrestricted subcontracting, and 20-day TMF deletion, which conflicts with sponsor accountability under ICH E6(R3) and India's NDCT Rules 2019 (where each month of delay costs $1.5M).
-- **Takeaway:** Evaluating bids on multi-year TCO, quality gates, and redlined regulatory safeguards prevents the winner's curse in high-stakes clinical outsourcing.
+- **Focus:** Select a CRO for a 2,400-patient, 120-site Phase III diabetes trial, fix contract risks, and structure vendor governance per the case prompt ([Helix_qn.docx](./Vendor-Management-and-Contracts/Helix_qn.docx)) and executive memo ([Helix_soln.docx](./Vendor-Management-and-Contracts/Helix_soln.docx)). *(Group 06: Aditya Pandya, Muthiah Sivavelan, Varshitha, Aniket Anand, Shrut Viroja Patel.)*
+- **Key Points:**
+  - Recommends specialist **MedPhase Partners** over lowest-bidder **BharatClin** and TrialCorp Global.
+  - Although BharatClin quoted 21% less in Year 1 ($30.00M vs. $38.00M), its projected 15% annual escalation and $30.00M in 5-year quality-failure costs make it $29.02M costlier over five years ($253.27M vs. $224.25M; $198.75M vs. $178.71M discounted at 8%), and it failed the minimum quality gate of 7 (scoring 6).
+  - Rejected the vendor's draft contract, which capped liability at $250,000, restricted regulator audits, permitted unapproved subcontracting, and shortened trial master file retention to 20 days, to protect sponsor accountability under ICH E6(R3) and India's NDCT Rules 2019 (where trial delays cost $1.5M/month).
+  - Added a 12-month exit assistance clause, open-format data return, fixed change-order rate cards, and dual-sourcing/safety stock for the single-source API intermediate in [Helix_soln.docx](./Vendor-Management-and-Contracts/Helix_soln.docx).
 
 ## Concept Map
 
-| Core Business Concept | Projects That Demonstrate It |
+| Core Concept | Demonstrating Projects & Files |
 | :--- | :--- |
-| **Corporate & Competitive Strategy** | Varun Beverages Limited (franchise & global growth); BYJU'S Case Study (M&A & competitor benchmarking) |
-| **Financial Accounting, Ratios & Valuation** | Vantage Foods (statements, ratios, 12x P/E); Varun Beverages Limited (quarterly PAT, EBITDA, finance costs) |
-| **Marketing & Retail Merchandising** | Retail Merchandising Audit (shelf-tier & health positioning); BYJU'S Case Study (CAC & marketing spend) |
-| **Operations, Supply Chain & Sourcing** | Helix Therapeutics (TCE, Kraljic Matrix, TCO, winner's curse); Varun Beverages Limited (capacity & distribution) |
-| **Corporate Governance, Risk & Contracts** | BYJU'S Case Study (board/auditor resignations & insolvency); Helix Therapeutics (MSA/SOW redlining & 3-tier governance) |
-| **Product Management, UX & Lean Validation** | IIITH Opportunity Hub (Kano, Conjoint, Norman audit, QFD, 14-day Build-Measure-Learn) |
-| **Sales Incentives & Org Alignment** | BYJU'S Case Study (bookings-driven commissions & credit-model misalignment) |
+| **Corporate & Competitive Strategy** | Varun Beverages ([Assignment1.pdf](./Assignment1.pdf)); BYJU'S Post-Mortem ([Byjus_CaseStudy/](./Byjus_CaseStudy/)) |
+| **Financial Accounting & Valuation** | Vantage Foods ([Assignment2.pdf](./Assignment2.pdf)); Varun Beverages ([Assignment1.pdf](./Assignment1.pdf)) |
+| **Marketing & Merchandising** | Retail Merchandising ([Assignment4.pdf](./Assignment4.pdf)); BYJU'S Post-Mortem ([Byjus_CaseStudy/](./Byjus_CaseStudy/)) |
+| **Operations & Strategic Sourcing** | Helix Therapeutics ([Vendor-Management-and-Contracts/](./Vendor-Management-and-Contracts/)); Varun Beverages ([Assignment1.pdf](./Assignment1.pdf)) |
+| **Governance, Risk & Contracts** | BYJU'S Post-Mortem ([Byjus_CaseStudy/](./Byjus_CaseStudy/)); Helix Therapeutics ([Vendor-Management-and-Contracts/](./Vendor-Management-and-Contracts/)) |
+| **Product Management & UX** | IIITH Opportunity Hub ([CCP/](./CCP/)) |
+| **Sales Incentives & Alignment** | BYJU'S Post-Mortem ([Byjus_CaseStudy/](./Byjus_CaseStudy/)) |
 
-## Skills and Tools
+## Skills & Tools
 
-- **Strategic & Analytical:** Problem framing, competitive benchmarking, M&A value testing, unit economics (CAC, LTV, churn), primary observational audits, and public filing/regulatory research (NCLT, MCA, NSE).
-- **Financial & Quantitative Modeling:** Financial statement compilation, ratio analysis (Liquidity, Leverage, ROE, ROA, Asset Turnover), P/E valuation, 5-year TCO, DCF/sensitivity modeling, and SLA service-credit design.
-- **Product & UX:** Kano Model, Conjoint Analysis, Quality Function Deployment (QFD), Norman Door Audit, low-fidelity prototyping, think-aloud testing, and Build-Measure-Learn experimentation.
-- **Sourcing & Governance:** Transaction-Cost Economics (TCE), Kraljic Matrix, contract redlining, exit-proofing, three-tier governance, and regulatory alignment (ICH E6(R3), NDCT Rules 2019, CDSCO).
-- **Tools & Formats:** Microsoft Word, Excel, PowerPoint, PDF deliverables, Google Forms, shared spreadsheets, store photography, and AI-assisted research/drafting (with disclosure).
+- **Strategy & Research:** Problem framing, competitive benchmarking, M&A evaluation, observational audits, and public/regulatory research.
+- **Financial & Cost Modeling:** Financial statements, ratio analysis, P/E valuation, 5-year TCO, 8% discounted TCO checks, escalation sensitivity, and SLA credit modeling.
+- **Product & UX:** Kano Model, Conjoint Analysis, Quality Function Deployment (QFD), Norman Door Audit, low-fidelity prototyping, and Build-Measure-Learn testing.
+- **Sourcing & Governance:** Transaction-Cost Economics (TCE), Kraljic Matrix, MSA/SOW redlining, exit planning, and regulatory alignment (ICH E6(R3), NDCT Rules 2019).
+- **Tools:** Word, Excel, PowerPoint, PDFs, Google Forms, shared spreadsheets, and store photography.
 
 ## Key Takeaways
 
-1. **Cheap upfront bids often carry the highest total cost:** Whether evaluating a CRO bid (Helix Therapeutics) or debt-fueled expansion (BYJU'S), multi-year escalation, quality failures, and hidden risks outweigh Year 1 savings.
-2. **Governance is a hard strategic asset:** Financial liquidity and market share cannot compensate for broken board oversight, misaligned sales incentives, or weak contract protections.
-3. **User and shopper behavior is shaped by structure:** Both digital platforms (IIITH Opportunity Hub) and physical aisles (Retail Merchandising) succeed when they reduce friction and surface high-value options clearly.
-4. **Cash conversion matters as much as top-line growth:** Profitable unit economics, controlled operating expenses, and free cash flow separate sustainable operators (Vantage Foods, VBL, PhysicsWallah) from fragile growth stories.
+1. **Low Year-1 prices can hide higher multi-year costs:** Escalation, quality failures, and operational friction frequently outweigh upfront savings.
+2. **Governance is a hard strategic asset:** Financial scale cannot offset broken board oversight, misaligned sales incentives, or weak contract protections.
+3. **Structure shapes behavior:** Both digital hubs and physical retail aisles perform better when friction is reduced and high-value options are surfaced clearly.
+4. **Cash conversion matters as much as growth:** Sustainable unit economics and free cash flow separate durable operators from fragile expansion stories.
 
 ## Repository Structure
 
